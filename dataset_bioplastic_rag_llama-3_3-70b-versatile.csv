@@ -1,0 +1,13 @@
+article_id,article_title,year,doi,formulation_id,is_control,feedstock,feedstock_variation,feedstock_raw_value,feedstock_raw_unit,feedstock_percent_normalized,polymer_matrix,plasticizer_type,plasticizer_variation,plasticizer_raw_value,plasticizer_raw_unit,plasticizer_percent_normalized,additives,biopolymer_percent,cellulose_percent,hemicellulose_percent,lignin_percent,protein_percent,lipid_percent,film_formation_method,drying_temperature_c,drying_time_h,pH,conditioning_relative_humidity_percent,measurement_temperature_c,measurement_humidity_percent,film_thickness_mm,tensile_strength_mpa,young_modulus_mpa,elongation_at_break_percent,water_vapor_permeability,oxygen_permeability,uv_transmittance_percent,contact_angle_deg,water_solubility_percent,antimicrobian_activity,moisture_content_percent,biodegradation_percent,TPC,TFC,DPPH,ABTS,FRAP,opacity,binding_energy_kcal_mol,,,unit_system_verified
+A002,Valorization of marine by-products,2025,https://doi.org/10.1016/j.lwt.2019.04.031,F1,TRUE,,,,,,gelatin,glycerol,100%,100,%,100,,,,,,,,,,,,50,25,50,,4.8,,182,11.8,,,68.4,70.8,,,,,,38.2,,,,,,,TRUE
+A002,Valorization of marine by-products,2025,https://doi.org/10.1016/j.lwt.2019.04.031,F3,FALSE,white-cheek shark protein hydrolysate,100%,100,%,100,gelatin,,,,,,,,,,,,,,,,,50,25,50,,20.5,,,5.3,,,96,56.8,,,,,,82.3,,,,,,,TRUE
+A003,Biodegradable protein-based films,2026,10.1016/j.lwt.2026.119578,F1,FALSE,sturgeon liver,,,,,chitosan,,,,,,,,,,,,,solvent casting,,,,50,25,,,1.656,,1.38,,,,,,,,,,,,,,,,,,TRUE
+A003,Biodegradable protein-based films,2026,10.1016/j.lwt.2026.119578,F2,FALSE,whey,,,,,chitosan,,,,,,,,,,,,,solvent casting,,,,50,25,,,5.54,,1.489,,,,,,,,,,,,,,,,,,TRUE
+A004,LWT 252 (2026) 119595,2026,,F1,TRUE,,,,,,PVA,,,,,,,,,,,,,,,,,,,,0.070623,26.933,,12.08,,,,,,,,,,,,,,,,,,
+A004,LWT 252 (2026) 119595,2026,,F2,FALSE,,,,,,PVA,,MPE 4%,,,,anthocyanin,,,,,,,,,,,,,,0.07756,24.213,,18.813,1.87,,,,,,,,,,54.28,,,,,,,
+A004,LWT 252 (2026) 119595,2026,,F3,FALSE,,,,,,PVA,,MPE 8%,,,,anthocyanin,,,,,,,,,,,,,,0.08209,20.613,,24.167,2.403,,,,,,,,,,75.361,,,,,,,
+A004,LWT 252 (2026) 119595,2026,,F4,FALSE,,,,,,PVA,,MPE 16%,,,,anthocyanin,,,,,,,,,,,,,,0.0857,16.283,,30.23,2.733,,,,,,,,,,91.726,,,,,,,
+A005,,2026,,F1,,starch,,,,,Starch/PBAT blend,,,,,,,,,,,,,,,,,,,,0.015,29.3,,363.8,,,,,,,,,,,,,,,,,,
+A005,,2026,,F2,,starch,,,,,Starch/PBAT blend,,,,,,,,,,,,,,,,,,,,0.015,26.1,,300.05,,,,,,,,,,,,,,,,,,
+A006,,,,F1,TRUE,,,,,,Pe-Sa,,,,,,B-PE,,,,,,,,,,,75,,,,,,,,,,,68.78,,,,,,,,,,,,,
+A006,,,,F2,FALSE,,,,,,Pe-Sa,,,,,,B-PE,,,,,,,,,,,75,,,,,,,,,,,49.95,,,,,,,,,,,,,
